@@ -1,9 +1,6 @@
-Welcome to the Meal Match wiki!
+# Meal Match - https://meal-match-grtx.onrender.com/
 
 ![image](https://github.com/user-attachments/assets/ea31acd7-b87c-40b7-9b9e-d9c1c6a3e032)
-https://meal-match-grtx.onrender.com/
-
-# Meal Match
 
 **Flexible and efficient meal planning:**
 Prep components, mix and match, and save time with the power of **Meal Match**.
@@ -24,7 +21,7 @@ Our AI engine learns your preferences, dietary needs, and current inventory to d
 
 - **Personalize Meals**: Get suggestions that match your taste, dietary restrictions, and what is already in your kitchen.
 - **Optimize Ingredients**: Repurpose leftovers and reduce food waste with creative and enjoyable combinations.
-- **Prep Smarter**: Let AI recommend what to batch prepare based on your schedule and nutritional goals.
+- **Prep Smarter**: Let AI recommend what to prepare based on your nutritional goals.
 
 ---
 
@@ -40,7 +37,7 @@ Our AI engine learns your preferences, dietary needs, and current inventory to d
 
 Meal Match is currently inactive in development. Want to contribute? Send us an email at sddfoodies@gmail.com for more information.
 
-## Built With
+## Technical Stack
 
 - **Frontend**: React / Tailwind CSS
 - **Backend**: Node.js / Express
