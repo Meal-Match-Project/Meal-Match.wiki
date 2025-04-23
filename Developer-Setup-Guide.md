@@ -1,3 +1,12 @@
+To start:
+* Download a fresh copy of the repository
+* Open a terminal and navigate to the folder where the repository is stored. Once in this folder, navigate to the "meal-match" folder with the command "cd meal-match"
+* Download the .ENV file and add it to the meal-match folder
+* Start the database by using the steps listed below
+* In a node terminal in the meal-match directory, type "npm i"
+* Once all of the libraries have been installed, type "npm run dev"
+* navigate to localhost:3000 in a browser window to load the site
+
 To run the database:
 
 * Go to mongodb.com and log in with the sddfoodies@gmail.com account
